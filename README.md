@@ -65,6 +65,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2235-add-two-integers](https://github.com/SrushtiHolkar/Leetcode/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/SrushtiHolkar/Leetcode/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SrushtiHolkar/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
