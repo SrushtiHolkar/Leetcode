@@ -117,4 +117,12 @@ LeetCode practice questions
 |  |
 | ------- |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/SrushtiHolkar/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/SrushtiHolkar/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
