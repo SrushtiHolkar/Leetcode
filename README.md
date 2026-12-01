@@ -19,6 +19,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SrushtiHolkar/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/SrushtiHolkar/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
 |  |
@@ -66,6 +67,7 @@ LeetCode practice questions
 ## Math
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2235-add-two-integers](https://github.com/SrushtiHolkar/Leetcode/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/SrushtiHolkar/Leetcode/tree/master/3360-stone-removal-game) |
@@ -94,6 +96,7 @@ LeetCode practice questions
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SrushtiHolkar/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
 |  |
@@ -128,4 +131,24 @@ LeetCode practice questions
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/SrushtiHolkar/Leetcode/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
