@@ -72,6 +72,7 @@ LeetCode practice questions
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/SrushtiHolkar/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SrushtiHolkar/Leetcode/tree/master/0009-palindrome-number) |
 | [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
