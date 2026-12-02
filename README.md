@@ -7,6 +7,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SrushtiHolkar/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SrushtiHolkar/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SrushtiHolkar/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -34,6 +35,7 @@ LeetCode practice questions
 ## Sorting
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SrushtiHolkar/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
@@ -44,6 +46,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SrushtiHolkar/Leetcode/tree/master/0005-longest-palindromic-substring) |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrushtiHolkar/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SrushtiHolkar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Manacher
@@ -53,6 +56,7 @@ LeetCode practice questions
 ## Hash Table
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SrushtiHolkar/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SrushtiHolkar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/SrushtiHolkar/Leetcode/tree/master/3934-smallest-unique-subarray) |
@@ -63,6 +67,7 @@ LeetCode practice questions
 ## Depth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SrushtiHolkar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Math
 |  |
@@ -126,6 +131,7 @@ LeetCode practice questions
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/SrushtiHolkar/Leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -151,4 +157,8 @@ LeetCode practice questions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
