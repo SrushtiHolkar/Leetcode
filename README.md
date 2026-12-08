@@ -11,6 +11,7 @@ LeetCode practice questions
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/SrushtiHolkar/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/SrushtiHolkar/Leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/SrushtiHolkar/Leetcode/tree/master/2256-minimum-average-difference) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SrushtiHolkar/Leetcode/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/SrushtiHolkar/Leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/SrushtiHolkar/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -100,6 +101,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/SrushtiHolkar/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Sliding Window
 |  |
 | ------- |
