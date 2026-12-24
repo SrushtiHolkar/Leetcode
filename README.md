@@ -114,6 +114,7 @@ LeetCode practice questions
 | ------- |
 | [0007-reverse-integer](https://github.com/SrushtiHolkar/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SrushtiHolkar/Leetcode/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/SrushtiHolkar/Leetcode/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2235-add-two-integers](https://github.com/SrushtiHolkar/Leetcode/tree/master/2235-add-two-integers) |
@@ -262,4 +263,8 @@ LeetCode practice questions
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/SrushtiHolkar/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/SrushtiHolkar/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
