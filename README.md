@@ -104,6 +104,7 @@ LeetCode practice questions
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SrushtiHolkar/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/SrushtiHolkar/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -115,6 +116,7 @@ LeetCode practice questions
 | [0007-reverse-integer](https://github.com/SrushtiHolkar/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SrushtiHolkar/Leetcode/tree/master/0009-palindrome-number) |
 | [0319-bulb-switcher](https://github.com/SrushtiHolkar/Leetcode/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/SrushtiHolkar/Leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2235-add-two-integers](https://github.com/SrushtiHolkar/Leetcode/tree/master/2235-add-two-integers) |
@@ -214,6 +216,7 @@ LeetCode practice questions
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/SrushtiHolkar/Leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1992-find-all-groups-of-farmland](https://github.com/SrushtiHolkar/Leetcode/tree/master/1992-find-all-groups-of-farmland) |
@@ -267,4 +270,8 @@ LeetCode practice questions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/SrushtiHolkar/Leetcode/tree/master/0319-bulb-switcher) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/SrushtiHolkar/Leetcode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
