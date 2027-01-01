@@ -36,6 +36,7 @@ LeetCode practice questions
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/SrushtiHolkar/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/SrushtiHolkar/Leetcode/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/SrushtiHolkar/Leetcode/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/SrushtiHolkar/Leetcode/tree/master/3934-smallest-unique-subarray) |
 ## Divide and Conquer
@@ -297,4 +298,8 @@ LeetCode practice questions
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/SrushtiHolkar/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/SrushtiHolkar/Leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
