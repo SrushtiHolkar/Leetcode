@@ -77,6 +77,7 @@ LeetCode practice questions
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SrushtiHolkar/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SrushtiHolkar/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/SrushtiHolkar/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrushtiHolkar/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SrushtiHolkar/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -100,6 +101,7 @@ LeetCode practice questions
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/SrushtiHolkar/Leetcode/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/SrushtiHolkar/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/SrushtiHolkar/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/SrushtiHolkar/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/SrushtiHolkar/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/SrushtiHolkar/Leetcode/tree/master/2295-replace-elements-in-an-array) |
